@@ -64,7 +64,7 @@ Tüm endpoint'ler `/api/v1` altındadır; auth dışındakiler `Authorization: B
 |---|---|
 | Auth | `POST /auth/register` (opsiyonel `invite_code` ile çifte katılım), `POST /auth/login`, `POST /auth/refresh`, `GET /auth/me` |
 | Çift | `GET /couple`, `PATCH /couple` (bütçe, düğün tarihi), `POST /couple/invite`, `POST /couple/join` |
-| Kullanıcı | `PATCH /users/me` (ad, bildirim tercihi) |
+| Kullanıcı | `PATCH /users/me` (ad, bildirim tercihi), `DELETE /users/me` (hesap silme — [sil.md](sil.md)) |
 | Ürünler | `GET/POST /products`, `GET/PATCH/DELETE /products/{id}` — filtreler: `category`, `is_favorite`, `is_done`, `limit`, `offset` |
 | İstatistik | `GET /stats/summary` (bütçe ve ana sayfa ekranlarının tüm türev değerleri) |
 | Kategoriler | `GET /categories` (sabit 6 kategori) |
