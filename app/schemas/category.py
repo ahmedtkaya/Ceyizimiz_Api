@@ -8,6 +8,7 @@ class CategoryEnum(str, Enum):
     banyo = "Banyo"
     salon = "Salon"
     elektronik = "Elektronik"
+    kişisel = "Kişisel"
 
 
 CATEGORIES: list[str] = [c.value for c in CategoryEnum]
